@@ -1,0 +1,18 @@
+# Bỏ file cấu hình nhạy cảm
+wp-config.php
+
+# Bỏ thư mục uploads (thường chứa ảnh nặng)
+wp-content/uploads/
+
+# Bỏ cache và log
+wp-content/cache/
+*.log
+
+# Bỏ thư mục LocalWP riêng (nếu có)
+*.sql
+*.zip
+
+# Bỏ các file hệ thống
+.DS_Store
+Thumbs.db
+desktop.ini
